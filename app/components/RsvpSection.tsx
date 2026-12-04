@@ -76,6 +76,7 @@ export default function RsvpSection() {
         name: name.trim(),
         attending,
         guestCount: isYes ? Number(guestCount) : 0,
+        source: "27 Dec site",
       };
 
       await fetch(RSVP_ENDPOINT, {
